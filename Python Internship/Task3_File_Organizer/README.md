@@ -48,6 +48,6 @@ A Python utility that organizes files in a selected directory into category fold
 Python, `os.scandir()`, `shutil.move()`, `pathlib`, `logging`, and exception handling.
 
 ## Author
-Hiteshri Gondane
+Oishee Biswas
 
 Datheon Python Programming Internship — Task 3
