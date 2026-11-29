@@ -25,7 +25,7 @@ This repository showcases my hands-on learning experience through Python program
 ## 📂 Repository Structure
 
 <p align="center">
-  <img src="repository-structure.png" alt="Datheon Internship Repository Structure" width="100%">
+  <img src="repo_structure.png" alt="Datheon Internship Repository Structure" width="100%">
 </p>
    
 ---
