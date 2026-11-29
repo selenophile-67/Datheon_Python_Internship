@@ -16,9 +16,9 @@ A collection of practical projects developed during my **Python Programming Inte
 
 ## 👩‍💻 About This Repository
 
-Welcome to my internship project repository!
+Welcome to my second internship project repository!
 
-This repository showcases my hands-on learning experience through Python programming tasks and application development. Each project focuses on practical implementation, logical thinking, and building useful applications.
+This repository showcases my hands-on learning experience through Python programming tasks and application development. Each project focuses on practical implementation, logical thinking and building useful applications.
 
 ---
 
@@ -46,11 +46,11 @@ A fun, terminal-based Hangman game developed using Python.
 
 **▶️ Run the project**
 ```bash
-cd Task1_1_Hangman
+cd Task1_Hangman
 python hangman.py
 ```
 
-**📁 Folder:** `Task1_1_Hangman/`
+**📁 Folder:** `Task1_Hangman/`
 
 ---
 
@@ -60,7 +60,7 @@ An interactive browser-based version of Hangman featuring a cartoon fantasy-them
 
 **✨ Key Features**
 - 🗺️ Interactive game interface.
-- 🎯 Three difficulty levels: Easy, Medium, and Hard.
+- 🎯 Three difficulty levels: Easy, Medium and Hard.
 - 🔊 Sound and vibration settings.
 - 🌙 Light and dark themes.
 - 💡 Hint system and game timer.
@@ -93,11 +93,11 @@ A Python command-line application designed to track stock investments and calcul
 
 **▶️ Run the project**
 ```bash
-cd Task_2_Stock_Portfolio_Tracker
+cd Task2_Stock_Portfolio_Tracker
 python portfolio.py
 ```
 
-**📁 Folder:** `Task_2_Stock_Portfolio_Tracker/`
+**📁 Folder:** `Task2_Stock_Portfolio_Tracker/`
 
 ---
 
@@ -119,7 +119,7 @@ python portfolio.py
 ## 🌱 What I Learned
 
 - Python fundamentals and problem-solving.
-- Working with functions, loops, and conditional statements.
+- Working with functions, loops and conditional statements.
 - CSV file handling and data processing.
 - Developing interactive web applications.
 - Using Git and GitHub for project management.
@@ -146,11 +146,11 @@ A Python-based utility that automatically organizes files into separate folders 
 ▶️ **Run the project**
 
 ```bash
-cd Task_3_File_Organizer
+cd Task3_File_Organizer
 python organizer.py
 ```
 
-**📁 Folder:** `Task_3_File_Organizer/`
+**📁 Folder:** `Task3_File_Organizer/`
 
 ---
 
@@ -167,7 +167,7 @@ A Python-based interactive terminal chatbot designed to answer customer support 
 - 🧠 Supports multiple-intent matching.
 - 🔄 Maintains a simple conversational flow.
 - ⚠️ Provides helpful fallback responses for unrecognized queries.
-- 👋 Supports exit commands such as `bye`, `exit`, and `quit`.
+- 👋 Supports exit commands such as `bye`, `exit` and `quit`.
 - 📂 Supports loading FAQ data from a JSON file.
 - 🛡️ Includes basic input and error handling.
 
@@ -180,7 +180,7 @@ A Python-based interactive terminal chatbot designed to answer customer support 
 ## 📁 Project Structure
 
 ```text
-Task_4_Chatbot/
+Task4_Chatbot/
 │
 ├── chatbot.py
 ├── README.md
@@ -230,33 +230,14 @@ Bot: Thank you for chatting with us. Goodbye!
 
 ---
 
-**Task 4 — Datheon Python Programming Internship**
+## 👩‍💻 Author
 
-*Built with Python 🐍*
+**Oishee Biswas**
 
-
----
-
-## 🏆 Internship Achievement – LinkedIn Post
-
-Successfully completed my 4-Week Python Programming Internship at Datheon with **9.3/10 (A+ Distinction)**.
-
-📢 [View My LinkedIn Achievement Post](https://lnkd.in/p/dKcCPnTK)
+GitHub: [@selenophile-67](https://github.com/selenophile-67)
 
 ---
 
-<div align="center">
+⭐ If you find this project interesting, consider giving the repository a star!
 
-## 🙋‍♀️ About Me
-
-**Hiteshri Gondane**
-
-*Python Programming Intern | Engineering Student | Aspiring Developer*
-
-Thank you for visiting my repository! ⭐
-
-If you find these projects interesting, feel free to explore the code and share your feedback.
-
-**Made with ❤️ and Python**
-
-</div>
+**Made with ❤️, built with Python 🐍 and a passion for building cinematic web experiences.**
