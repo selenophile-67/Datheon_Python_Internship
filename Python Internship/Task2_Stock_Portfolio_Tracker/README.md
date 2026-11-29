@@ -37,3 +37,5 @@ The supplied S&P 500 constituents dataset contains company/ticker information, n
 
 Educational project only; not investment advice.
 
+## Author
+Oishee Biswas
