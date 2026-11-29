@@ -1,5 +1,8 @@
 # 📁 Automated File Organizer and Cleanup Utility
 
+Python Programming Internship — Task 3.
+
+## Project Overview
 A Python utility that organizes files in a selected directory into category folders based on file extensions.
 
 ## Features
@@ -49,5 +52,3 @@ Python, `os.scandir()`, `shutil.move()`, `pathlib`, `logging`, and exception han
 
 ## Author
 Oishee Biswas
-
-Datheon Python Programming Internship — Task 3
