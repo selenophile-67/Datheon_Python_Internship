@@ -42,4 +42,4 @@ python hangman.py
 - Validating user input
 
 ## Author
-Hiteshri Gondane
+Oishee Biswas
