@@ -3,12 +3,12 @@
 A Python utility that organizes files in a selected directory into category folders based on file extensions.
 
 ## Features
-- Sorts files into Documents, Images, Videos, Archives, and Code.
+- Sorts files into Documents, Images, Videos, Archives and Code.
 - Creates category folders automatically.
 - Avoids overwriting duplicate filenames by adding a numeric suffix.
 - Handles permission and filesystem errors.
 - Logs operations to `organizer.log`.
-- Prints a summary of moved, skipped, and failed files.
+- Prints a summary of moved, skipped and failed files.
 - Uses Python's standard library; no extra packages are required.
 
 ## Requirements
