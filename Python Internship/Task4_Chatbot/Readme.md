@@ -1,5 +1,8 @@
 # Rule-Based Interactive Terminal Assistant / Chatbot
 
+Python Programming Internship — Task 4.
+
+## Project Overview
 A Python terminal-based customer support chatbot that uses regular expressions and predefined rules to recognize user intents and return contextual responses. It supports multiple intents in one message, a JSON FAQ dataset, fallback replies and graceful exit commands.
 
 ## Features
