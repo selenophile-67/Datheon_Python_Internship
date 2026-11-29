@@ -9,7 +9,7 @@ A Python terminal-based customer support chatbot that uses regular expressions a
 - Regex-based keyword and phrase matching
 - Optional external FAQ dataset (`faq.json`)
 - Fallback response for unknown queries
-- Exit commands: `bye`, `goodbye`, `exit`, and `quit`
+- Exit commands: `bye`, `goodbye`, `exit` and `quit`
 - Input validation and exception handling
 
 ## Folder structure
@@ -22,7 +22,7 @@ Task_4_Chatbot/
 
 ## Requirements
 - Python 3.8 or later
-- No third-party packages required (`re`, `json`, and `pathlib` are part of Python's standard library)
+- No third-party packages required (`re`, `json` and `pathlib` are part of Python's standard library)
 
 ## Run the chatbot
 Open a terminal in this folder and run:
@@ -66,3 +66,6 @@ The built-in FAQ entries remain available. Entries in `faq.json` add new intents
 ## Notes
 - The business details and policies in this sample are demonstration content. Replace them with verified details before using the chatbot for a real business.
 - Matching is rule-based; it does not use machine learning or a large language model.
+
+## Author
+Oishee Biswas
