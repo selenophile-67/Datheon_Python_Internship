@@ -1,6 +1,6 @@
 # Rule-Based Interactive Terminal Assistant / Chatbot
 
-A Python terminal-based customer support chatbot that uses regular expressions and predefined rules to recognize user intents and return contextual responses. It supports multiple intents in one message, a JSON FAQ dataset, fallback replies, and graceful exit commands.
+A Python terminal-based customer support chatbot that uses regular expressions and predefined rules to recognize user intents and return contextual responses. It supports multiple intents in one message, a JSON FAQ dataset, fallback replies and graceful exit commands.
 
 ## Features
 - Greeting recognition
