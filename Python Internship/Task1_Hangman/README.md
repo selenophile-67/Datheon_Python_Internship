@@ -1,5 +1,7 @@
 # Hangman Worlds — Python Console Game
 
+Python Programming Internship — Task 1.
+
 ## Project Overview
 Hangman Worlds is a terminal-based word-guessing game developed using Python. The player must guess a hidden word one letter at a time within a limited number of attempts.
 
