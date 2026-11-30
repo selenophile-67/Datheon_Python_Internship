@@ -8,7 +8,7 @@ A collection of practical projects developed during my **Python Programming Inte
 
 <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Projects-4-success?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Status-%20Completed-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Completed-orange?style=for-the-badge" />
 
 </div>
 
