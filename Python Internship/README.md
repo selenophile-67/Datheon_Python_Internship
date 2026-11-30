@@ -7,7 +7,7 @@
 A collection of practical projects developed during my **Python Programming Internship at Datheon**.
 
 <img src="https://img.shields.io/badge/Language-Python-blue?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Projects-2-success?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Projects-4-success?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Status-In%20Progress-orange?style=for-the-badge" />
 
 </div>
