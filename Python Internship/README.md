@@ -238,6 +238,6 @@ GitHub: [@selenophile-67](https://github.com/selenophile-67)
 
 ---
 
-⭐ If you find this project interesting, consider giving the repository a star!
+If you find this project interesting, consider giving the repository ⭐!
 
 **Made with ❤️, built with Python 🐍 and a passion for building cinematic web experiences.**
